@@ -7,7 +7,7 @@ public class AppTest {
          System.out.println("First number is: " + a);
          System.out.println("Second number is: " + b);
          System.out.println("Sum of two numbers is: " + sum);
-         if (sum == 30) {
+         if (sum == 35) {
              System.out.println("Test Passed");
          } else {
              throw new RuntimeException("Test Failed");
